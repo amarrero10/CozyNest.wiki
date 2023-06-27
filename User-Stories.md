@@ -39,21 +39,25 @@
    These buttons provide a convenient way for unauthenticated users to access the sign-up and log-in functionality.
 
 # List of All Spots
-- As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
+- As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price at the root directory "/".
+- As a user, I should see a grid layout with no more than four spots per row and no less than 1 per row.
 - As a user, I want each spot tile to have a tooltip displaying the name of the spot.
-- As a user, I want each spot tile to have a star rating indicating its popularity.
+- As a user, I want each spot tile to have a star rating indicating its average rating.
 - As a user, I want to be able to click on a spot tile to navigate to its detail page.
+
 
 # View Spot Details
 - As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page, along with the location, host's name, description, and price.
 - As a user, I want to be able to view additional spot images on the details page.
-- As a user, I want the details page to display the spot's availability and any special features.
+- As a user, when see the reviews I should see the reviewer's first name, date of the review, and the comment. 
+- As a user, I want to be able to see the average rating, the number of reviews, and all reviews beneath the spot details.
 - As a user, I want to see a "Reserve" button on the details page to initiate the booking process.
 
 # Create a New Spot
-- As an authenticated user, I want to be able to create a new spot to include in the listings.
-- As an authenticated user, I want to receive useful error messages if I make a mistake while creating a spot.
-- As an authenticated user, I want to see the details of the newly created spot immediately after successfully creating it.
+* When on `/spots/new`
+** As an authenticated user, I want to be able to create a new spot to include in the listings.
+* As an authenticated user, I want to receive useful error messages if I make a mistake while creating a spot.
+* As an authenticated user, I want to see the details of the newly created spot immediately after successfully creating it.
 
 # Manage Spots
 - As an authenticated user, I want to be able to view the spots I have posted in one place.
