@@ -44,5 +44,31 @@
 - As a user, I want each spot tile to have a star rating indicating its popularity.
 - As a user, I want to be able to click on a spot tile to navigate to its detail page.
 
+# View Spot Details
+- As a site visitor or authenticated user, I want to see a minimum of 1 image (preview image) on the spot's details page, along with the location, host's name, description, and price.
+- As a user, I want to be able to view additional spot images on the details page.
+- As a user, I want the details page to display the spot's availability and any special features.
+- As a user, I want to see a "Reserve" button on the details page to initiate the booking process.
+
+# Create a New Spot
+- As an authenticated user, I want to be able to create a new spot to include in the listings.
+- As an authenticated user, I want to receive useful error messages if I make a mistake while creating a spot.
+- As an authenticated user, I want to see the details of the newly created spot immediately after successfully creating it.
+
+# Manage Spots
+- As an authenticated user, I want to be able to view the spots I have posted in one place.
+- As an authenticated user, I want to be able to update a spot I posted.
+- As an authenticated user, I want to be able to delete a spot I posted.
+- As an authenticated user, if I have not posted any spots, I want to see a friendly message.
+
+# Update A Spot
+- As an authenticated user, I want to be able to update a spot I created.
+- As an authenticated user, I want the spot update form to be pre-populated with the existing spot information.
+- As an authenticated user, I want the updated spot details to be displayed after a successful update.
+
+# Delete A Spot
+- As an authenticated user, I want to be able to delete a spot I created.
+- As an authenticated user, I want to be prompted to confirm the deletion of a spot before it is permanently removed.
+- As an authenticated user, I want the spot to be removed from the spot list immediately after deletion.
 
 These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
