@@ -55,9 +55,13 @@
 
 # Create a New Spot
 * When on `/spots/new`
- * As an authenticated user, I want to be able to create a new spot to include in the listings.
-* As an authenticated user, I want to receive useful error messages if I make a mistake while creating a spot.
-* As an authenticated user, I want to see the details of the newly created spot immediately after successfully creating it.
+  * As an authenticated user, I want to be able to create a new spot to include in the listings via a create a new spot form.
+  * When I am on the form I would like to enter the country, address, city, state, and optional inputs for latitude and longitude.
+  * also on the form, I want to be able to add a description, a title, the price, and a input to enter image URLs.
+  * If I enter invalid data on the sign-up form, I want the website to inform me of the validations I failed to pass and 
+   prevent me from submitting until all fields pass validation. This way, I can fix the invalid fields and attempt to submit 
+   again.
+  * At the bottom of the form will be a Create Spot button. Upon successful completion, I will be directed to `/my-spots`
 
 # Manage Spots
 - As an authenticated user, I want to be able to view the spots I have posted in one place.
