@@ -80,5 +80,99 @@
   - As an authenticated user, I want a confirmation modal to appear, asking me to confirm the deletion before permanently removing the spot.
   - As an authenticated user, I expect the spot to be immediately removed from the spot list after confirming the deletion in the modal.
 
+# View Rating and Reviews
+
+## User Stories
+
+As a site visitor or authenticated user:
+- When viewing the home page, I want to see the average rating (rounded to 1 decimal place) of each spot.
+- When viewing a spot's details, I want to see the reviews posted for that spot in descending order (from most recent).
+- If there are no reviews yet, I should see a prompt encouraging me to leave the first review.
+- I want to see the average rating (rounded to the nearest single decimal place) and the number of reviews for each spot.
+
+### Home Page
+
+- Each spot tile in the tile list on the home page must display the average star rating immediately below the thumbnail and to the right of the spot's name.
+- The average star rating should be represented by a star icon followed by the average rating (e.g., 3.0 or 4.89, NOT 3 or 5).
+
+### Spot Detail Page
+
+- The review summary info should be displayed in two different places:
+  - In the callout information box.
+  - Before the list of reviews.
+- The review summary info should include the average star rating of all the reviews for that spot and the review count.
+- The average star rating should be represented by a star icon followed by the average rating (e.g., 3.0 or 4.89, NOT 3 or 5).
+- If there are no reviews for the spot, the text "New" should be displayed next to the star icon instead.
+- The review count should be an integer representing the total number of reviews for that spot, followed by the text "Reviews" (e.g., "4 Reviews").
+- If the review count is 1, it should show "1 Review" (not "1 Reviews").
+- There should be a centered dot (·) between the star rating and the review count.
+- If the review count is zero (no reviews yet), it should not display the centered dot or the review count (only the average star rating).
+
+### Review List
+
+- The spot's detail page should show a list of reviews below the spot's information.
+- The reviews should be listed in descending order, with the newest reviews at the top and the oldest reviews at the bottom.
+- Each review in the list should include:
+  - The reviewer's first name.
+  - The month and year the review was posted (e.g., December 2022).
+  - The review comment text.
+- If no reviews have been posted yet and the current user is logged in (and not the owner of the spot), the reviews list should be replaced with the text "Be the first to post a review!"
+
+# Post a Review
+
+## User Stories
+
+As an authenticated user:
+- When viewing a spot's details, I want to be able to leave a review for that spot.
+- When posting a review, I want to be able to set a star rating from 1 to 5.
+- If I forget to enter text or a rating for the review, I want to see a friendly error.
+### Spot Detail Page
+
+- If the current user is logged in and viewing a spot's detail page for a spot they haven't reviewed yet, a "Post Your Review" button should be displayed between the rating/reviews heading and the list of reviews.
+- If the current user is logged in and viewing a spot's detail page for a spot they are the owner of, the "Post Your Review" button should be hidden.
+- If the current user is logged in and viewing a spot's detail page for a spot they have already reviewed, the "Post Your Review" button should be hidden.
+- If the current user is not logged in and viewing a spot's detail page, the "Post Your Review" button should be hidden.
+
+### Post Review Modal
+
+- Clicking the "Post Your Review" button should open a modal popup window containing a new review form.
+- The modal should have a title at the top with the text "How was your stay?".
+- It should include a comment text area with a placeholder of "Leave your review here...".
+- A star rating input ranging from 1 to 5 stars should be provided, followed by a label of "Stars".
+- The submit button should have the text "Submit Your Review".
+- The "Submit Your Review" button should be disabled when there are fewer than 10 characters in the comment text area or when no stars are selected.
+- In case of a server error, an error message should be displayed below the title (although server errors should not occur under normal circumstances).
+
+### Successful Review Submission
+
+- When a review is successfully created, it should appear at the top of the reviews list.
+- The average star rating and review summary info should be updated in both places.
+
+### Delete a Review
+
+#### User Stories
+
+As an authenticated user, I want to be able to delete a review I posted.
+
+#### Review Management
+
+- On a review that the logged-in user has posted, a "Delete" button should be displayed below the review's comment.
+- On a review that the logged-in user did not post, the "Delete" button should be hidden.
+
+#### Confirmation Modal
+
+- Clicking the "Delete" button on a review should open a confirmation modal popup window.
+- The modal should contain:
+  - Title: "Confirm Delete"
+  - Message: "Are you sure you want to delete this review?"
+  - Red button: "Yes (Delete Review)"
+  - Dark grey button: "No (Keep Review)"
+
+#### Deleting a Review
+
+- Clicking the "Yes (Delete Review)" button in the confirmation modal should delete the review.
+- After a review is deleted, it should be removed from the review list on the review management page and the spot's detail page.
+- No refresh should be necessary.
+
 
 These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
