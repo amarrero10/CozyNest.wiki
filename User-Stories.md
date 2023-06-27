@@ -1,0 +1,41 @@
+1. Sign up:
+   As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+   - When I'm on the /signup page, I would like to enter my email, username, first name, last name, and preferred password on 
+   a clearly laid out form.
+   - I expect the website to log me in upon successful completion of the sign-up form so that I can seamlessly access the 
+   site's functionality.
+   - If I enter invalid data on the sign-up form, I want the website to inform me of the validations I failed to pass and 
+   prevent me from submitting until all fields pass validation. This way, I can fix the invalid fields and attempt to submit 
+   again.
+
+2. Log in:
+   As a registered and authorized user, I want to be able to log in to the website via a log-in form.
+   - When I'm on the /login page, I expect to see a clearly laid out form where I can enter my email and password.
+   - Upon successful completion of the log-in form, I want the website to log me in so that I can seamlessly access the site's 
+   functionality.
+   - If I enter invalid data on the log-in form, I expect the website to inform me of the validations I failed to pass and 
+   prevent me from submitting until all fields pass validation. This allows me to fix the invalid fields and attempt to submit 
+   again.
+
+3. Demo User:
+   As an unregistered and unauthorized user, I would like an easy-to-find and clearly labeled button on the /login pages that 
+   allows me to visit the site as a guest without signing up or logging in.
+   - When I'm on either the /login pages, I can click on a Demo User button to log me in and grant me access as a 
+   normal user.
+   - This feature allows me to test the site's features and functionality without needing to stop and enter credentials.
+
+4. Log Out:
+   As a logged-in user, I want to log out via an easy-to-find log out button on the navigation bar.
+   - While on any page of the site, I expect to see a log out button in the navigation bar.
+   - Clicking on the log out button should log me out of my account and redirect me to the homepage.
+   - This feature makes it easy for me to log out and keep my information secure.
+
+5. Sign up and Log in buttons:
+   As an unauthenticated user, I want to see sign up and log in buttons on the website.
+   -If I am not logged in, I expect to see clearly labeled sign up and log in buttons on relevant pages, such as the homepage 
+   or navigation bar.
+   -Clicking on the sign up button should load a sign up modal with a sign up form.
+   -Clicking on the log in button should load a log in modal with a log in form.
+   These buttons provide a convenient way for unauthenticated users to access the sign-up and log-in functionality.
+
+These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
