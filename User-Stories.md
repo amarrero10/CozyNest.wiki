@@ -55,7 +55,7 @@
 
 # Create a New Spot
 * When on `/spots/new`
-* * As an authenticated user, I want to be able to create a new spot to include in the listings.
+ * As an authenticated user, I want to be able to create a new spot to include in the listings.
 * As an authenticated user, I want to receive useful error messages if I make a mistake while creating a spot.
 * As an authenticated user, I want to see the details of the newly created spot immediately after successfully creating it.
 
