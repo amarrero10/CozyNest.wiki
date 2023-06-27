@@ -68,17 +68,12 @@
 # Manage Spots
 - As an authenticated user, I want to be able to view the spots I have created in one place at `/my-spots`.
   - Each Spot should be it's own card that contains a preview image, the location, the ratings, and a button to update the spot and a button to delete the spot.
-    - The update button will direct me to `/spots/:spotId/edit`
-    - There will be the same form I saw when creating a new spot. The optional inputs will be Latitude, Longitude, and any Image URLs.
-    - The delete button will bring up a modal that will ask me if I am sure I want to delete the spot.
-- As an authenticated user, if I have not posted any spots, I want to see a friendly message.
-
-# Update A Spot
+  - ## Update A Spot
 - As an authenticated user, I want to be able to update a spot I created.
 - As an authenticated user, I want the spot update form to be pre-populated with the existing spot information.
 - As an authenticated user, I want the updated spot details to be displayed after a successful update.
 
-# Delete A Spot
+  - # Delete A Spot
 - As an authenticated user, I want to be able to delete a spot I created.
 - As an authenticated user, I want to be prompted to confirm the deletion of a spot before it is permanently removed.
 - As an authenticated user, I want the spot to be removed from the spot list immediately after deletion.
