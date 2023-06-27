@@ -67,15 +67,17 @@
 
 # Manage Spots
 - As an authenticated user, I want to be able to view the spots I have created in one place at `/my-spots`.
-  - Each Spot should be it's own card that contains a preview image, the location, the ratings, and a button to update the spot and a button to delete the spot.
-- ## Update A Spot
-  - As an authenticated user, I want to be able to update a spot I created.
-  - As an authenticated user, I want the spot update form to be pre-populated with the existing spot information.
+  - Each spot should be presented as a card, featuring a preview image, location, ratings, and buttons to update or delete the spot.
+
+- ## Update a Spot
+  - As an authenticated user, I want the ability to update a spot I created.
+  - As an authenticated user, I expect the spot update form to be pre-populated with the existing spot information.
   - As an authenticated user, I want the updated spot details to be displayed after a successful update.
 
-- ## Delete A Spot
+- ## Delete a Spot
   - As an authenticated user, I want to be able to delete a spot I created.
-  - As an authenticated user, I want to be prompted to confirm the deletion of a spot before it is permanently removed.
-  - As an authenticated user, I want the spot to be removed from the spot list immediately after deletion.
+  - As an authenticated user, I want a confirmation modal to appear, asking me to confirm the deletion before permanently removing the spot.
+  - As an authenticated user, I expect the spot to be immediately removed from the spot list after confirming the deletion in the modal.
+
 
 These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
