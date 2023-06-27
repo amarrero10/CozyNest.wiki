@@ -1,4 +1,4 @@
-*** Sign up: ***
+--- Sign up:---
    As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
    - When I'm on the /signup page, I would like to enter my email, username, first name, last name, and preferred password on 
    a clearly laid out form.
