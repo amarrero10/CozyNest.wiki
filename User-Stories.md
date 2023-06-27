@@ -72,6 +72,7 @@
 - ## Update a Spot
   - As an authenticated user, I want the ability to update a spot I created.
   - As an authenticated user, I expect the spot update form to be pre-populated with the existing spot information.
+  - As an authenticated user, after clicking the "Update" button on a spot, I should be redirected to the spot's update page at `/spots/:spotId/edit`.
   - As an authenticated user, I want the updated spot details to be displayed after a successful update.
 
 - ## Delete a Spot
