@@ -51,6 +51,8 @@
 - As a user, I want to be able to view additional spot images on the details page.
 - As a user, when see the reviews I should see the reviewer's first name, date of the review, and the comment. 
 - As a user, I want to be able to see the average rating, the number of reviews, and all reviews beneath the spot details.
+- If a spot is brand new or has no ratings, there will be no reviews and the rating will be "New"
+- If I am the owner of the spot, I will not be able to post a review or reserve the spot.
 - As a user, I want to see a "Reserve" button on the details page to initiate the booking process.
 
 # Create a New Spot
@@ -61,12 +63,14 @@
   * If I enter invalid data on the sign-up form, I want the website to inform me of the validations I failed to pass and 
    prevent me from submitting until all fields pass validation. This way, I can fix the invalid fields and attempt to submit 
    again.
-  * At the bottom of the form will be a Create Spot button. Upon successful completion, I will be directed to `/my-spots`
+  * At the bottom of the form will be a Create Spot button. Upon successful completion, I will be directed to `/my-spots` where I can view and manage my spots.
 
 # Manage Spots
-- As an authenticated user, I want to be able to view the spots I have posted in one place.
-- As an authenticated user, I want to be able to update a spot I posted.
-- As an authenticated user, I want to be able to delete a spot I posted.
+- As an authenticated user, I want to be able to view the spots I have created in one place at `/my-spots`.
+  - Each Spot should be it's own card that contains a preview image, the location, the ratings, and a button to update the spot and a button to delete the spot.
+    - The update button will direct me to `/spots/:spotId/edit`
+    - There will be the same form I saw when creating a new spot. The optional inputs will be Latitude, Longitude, and any Image URLs.
+    - The delete button will bring up a modal that will ask me if I am sure I want to delete the spot.
 - As an authenticated user, if I have not posted any spots, I want to see a friendly message.
 
 # Update A Spot
