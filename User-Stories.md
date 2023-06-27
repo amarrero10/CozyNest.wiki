@@ -32,10 +32,10 @@
 
 5. Sign up and Log in buttons:
    As an unauthenticated user, I want to see sign up and log in buttons on the website.
-   -If I am not logged in, I expect to see clearly labeled sign up and log in buttons on relevant pages, such as the homepage 
+   - If I am not logged in, I expect to see clearly labeled sign up and log in buttons on relevant pages, such as the homepage 
    or navigation bar.
-   -Clicking on the sign up button should load a sign up modal with a sign up form.
-   -Clicking on the log in button should load a log in modal with a log in form.
+   - Clicking on the sign up button should load a sign up modal with a sign up form.
+   - Clicking on the log in button should load a log in modal with a log in form.
    These buttons provide a convenient way for unauthenticated users to access the sign-up and log-in functionality.
 
 These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
