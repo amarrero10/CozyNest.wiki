@@ -1,4 +1,4 @@
---- Sign up:---
+# Sign up:
    As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
    - When I'm on the /signup page, I would like to enter my email, username, first name, last name, and preferred password on 
    a clearly laid out form.
@@ -8,7 +8,7 @@
    prevent me from submitting until all fields pass validation. This way, I can fix the invalid fields and attempt to submit 
    again.
 
-2. Log in:
+# Log in:
    As a registered and authorized user, I want to be able to log in to the website via a log-in form.
    - When I'm on the /login page, I expect to see a clearly laid out form where I can enter my email and password.
    - Upon successful completion of the log-in form, I want the website to log me in so that I can seamlessly access the site's 
