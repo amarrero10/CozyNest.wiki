@@ -73,7 +73,7 @@
   - As an authenticated user, I want the spot update form to be pre-populated with the existing spot information.
   - As an authenticated user, I want the updated spot details to be displayed after a successful update.
 
-- # Delete A Spot
+- ## Delete A Spot
   - As an authenticated user, I want to be able to delete a spot I created.
   - As an authenticated user, I want to be prompted to confirm the deletion of a spot before it is permanently removed.
   - As an authenticated user, I want the spot to be removed from the spot list immediately after deletion.
