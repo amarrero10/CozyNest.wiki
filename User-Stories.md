@@ -20,7 +20,7 @@
 3. Demo User:
    As an unregistered and unauthorized user, I would like an easy-to-find and clearly labeled button on the /login pages that 
    allows me to visit the site as a guest without signing up or logging in.
-   - When I'm on either the /login pages, I can click on a Demo User button to log me in and grant me access as a 
+   - When I'm on the /login page, I can click on a Demo User button to log me in and grant me access as a 
    normal user.
    - This feature allows me to test the site's features and functionality without needing to stop and enter credentials.
 
@@ -35,7 +35,7 @@
    - If I am not logged in, I expect to see clearly labeled sign up and log in buttons on relevant pages, such as the homepage 
    or navigation bar.
    - Clicking on the sign up button should load a sign up modal with a sign up form.
-   - Clicking on the log in button should load a log in modal with a log in form.
+   - Clicking on the log in button should load a log in modal with a log in form and Demo User button.
    These buttons provide a convenient way for unauthenticated users to access the sign-up and log-in functionality.
 
 These user stories address key functionalities related to signing up, logging in, using a demo user, and logging out in the CozyNest application. They aim to provide a seamless and user-friendly experience for both registered and unregistered users.
