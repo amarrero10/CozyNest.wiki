@@ -56,7 +56,7 @@
 - As a user, I want to see a "Reserve" button on the details page to initiate the booking process.
 
 # Create a New Spot
-* When on `/spots/new`
+* When on `/create-spot`
   * As an authenticated user, I want to be able to create a new spot to include in the listings via a create a new spot form.
   * When I am on the form I would like to enter the country, address, city, state, and optional inputs for latitude and longitude.
   * also on the form, I want to be able to add a description, a title, the price, and a input to enter image URLs.
@@ -72,7 +72,7 @@
 - ## Update a Spot
   - As an authenticated user, I want the ability to update a spot I created.
   - As an authenticated user, I expect the spot update form to be pre-populated with the existing spot information.
-  - As an authenticated user, after clicking the "Update" button on a spot, I should be redirected to the spot's update page at `/spots/:spotId/edit`.
+  - As an authenticated user, after clicking the "Update" button on a spot, I should be redirected to the spot's update page at `/edit-spot`.
   - As an authenticated user, I want the updated spot details to be displayed after a successful update.
 
 - ## Delete a Spot
